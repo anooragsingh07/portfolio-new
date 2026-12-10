@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anooragsingh07.github.io/portfolio-new/sitemap.xml

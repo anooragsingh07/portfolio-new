@@ -1,0 +1,396 @@
+{
+  "results": [
+    {
+      "name": "nav education",
+      "ok": true,
+      "detail": "y=1067 expected=1067"
+    },
+    {
+      "name": "nav education header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav projects",
+      "ok": true,
+      "detail": "y=2071 expected=2071"
+    },
+    {
+      "name": "nav projects header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav skills",
+      "ok": true,
+      "detail": "y=4240 expected=4240"
+    },
+    {
+      "name": "nav skills header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav about",
+      "ok": true,
+      "detail": "y=5556 expected=5556"
+    },
+    {
+      "name": "nav about header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav blog",
+      "ok": true,
+      "detail": "y=6656 expected=6656"
+    },
+    {
+      "name": "nav blog header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav contact",
+      "ok": true,
+      "detail": "y=8163 expected=8163"
+    },
+    {
+      "name": "nav contact header scrolled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "nav home button top",
+      "ok": true,
+      "detail": "y=0"
+    },
+    {
+      "name": "hero get in touch",
+      "ok": true,
+      "detail": "y=8163 expected=8163"
+    },
+    {
+      "name": "footer back to top",
+      "ok": true,
+      "detail": "y=0"
+    },
+    {
+      "name": "social links",
+      "ok": true,
+      "detail": "[[\"github\",\"https://github.com/anooragsingh07\"],[\"linkedin\",\"https://linkedin.com/in/anooragsingh\"],[\"x\",\"https://x.com/code_anoorag\"],[\"medium\",\"https://medium.com/@anooragsingh0007\"],[\"codolio\",\"https://codolio.com/profile/Anoorag%20Singh\"]]"
+    },
+    {
+      "name": "resume link",
+      "ok": true,
+      "detail": "resume/Resume.pdf / target=_blank / download=null"
+    },
+    {
+      "name": "contact resume link",
+      "ok": true,
+      "detail": "resume/Resume.pdf"
+    },
+    {
+      "name": "email link",
+      "ok": true,
+      "detail": "mailto:anooragsingh0007@gmail.com"
+    },
+    {
+      "name": "phone removed from contact",
+      "ok": true,
+      "detail": "null"
+    },
+    {
+      "name": "footer year",
+      "ok": true,
+      "detail": "2026"
+    },
+    {
+      "name": "blog links",
+      "ok": true,
+      "detail": "[[\"blog-article-simulating-cpu-scheduling\",\"blog/simulating-cpu-scheduling.html\"],[\"blog-article-why-i-love-cpp\",\"blog/why-i-love-cpp.html\"],[\"blog-article-understanding-cpu-scheduling\",\"blog/understanding-cpu-scheduling.html\"],[\"blog-article-mind-minute\",\"blog/mind-minute.html\"],[\"blog-article-learning-finance-through-code\",\"blog/learning-finance-through-code.html\"]]"
+    },
+    {
+      "name": "github more writing",
+      "ok": true,
+      "detail": "https://github.com/anooragsingh07"
+    },
+    {
+      "name": "project cards",
+      "ok": true,
+      "detail": "count=10"
+    },
+    {
+      "name": "project links external",
+      "ok": true,
+      "detail": "count=17"
+    },
+    {
+      "name": "project project-card-simpleaiassistant",
+      "ok": true,
+      "detail": "https://github.com/anooragsingh07/Simple-AI-Assistant"
+    },
+    {
+      "name": "project project-card-dispensarymanagement",
+      "ok": true,
+      "detail": "https://github.com/anooragsingh07/Dispensary-Management-System"
+    },
+    {
+      "name": "project project-card-flights",
+      "ok": true,
+      "detail": "https://github.com/anooragsingh07/Flights"
+    },
+    {
+      "name": "project project-card-cardealership",
+      "ok": true,
+      "detail": "https://car-dealership-inventory-system-jk1.vercel.app | https://github.com/anooragsingh07/Car-Dealership-Inventory-System"
+    },
+    {
+      "name": "project project-card-cpuschedsim",
+      "ok": true,
+      "detail": "https://anooragsingh07.github.io/CPU-SchedSim--CPU-Scheduling-Simulator-/ | https://github.com/anooragsingh07/CPU-SchedSim--CPU-Scheduling-Simulator-"
+    },
+    {
+      "name": "project project-card-shopkart",
+      "ok": true,
+      "detail": "https://github.com/anooragsingh07/Assignment-SDE | https://github.com/anooragsingh07/Assignment-SDE"
+    },
+    {
+      "name": "project project-card-smartshelf",
+      "ok": true,
+      "detail": "https://anooragsingh07.github.io/Smart-Shelf/ | https://github.com/anooragsingh07/Smart-Shelf"
+    },
+    {
+      "name": "project project-card-mindminute",
+      "ok": true,
+      "detail": "https://anooragsingh07.github.io/Mind-Minute/ | https://github.com/anooragsingh07/Mind-Minute"
+    },
+    {
+      "name": "project project-card-financetracker",
+      "ok": true,
+      "detail": "https://anooragsingh07.github.io/Student-Finance-Tracker/ | https://github.com/anooragsingh07/Student-Finance-Tracker/"
+    },
+    {
+      "name": "project project-card-landingpages",
+      "ok": true,
+      "detail": "https://anooragsingh07.github.io/Login-Page-using-Tailwind/ | https://github.com/anooragsingh07/Login-Page-using-Tailwind"
+    },
+    {
+      "name": "resume opens in new tab",
+      "ok": true,
+      "detail": "http://127.0.0.1:8000/resume/Resume.pdf download=false"
+    },
+    {
+      "name": "copy email",
+      "ok": true,
+      "detail": "copied=anooragsingh0007@gmail.com"
+    },
+    {
+      "name": "copy email reverts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme dark",
+      "ok": true,
+      "detail": "{\"dark\":true,\"stored\":\"dark\",\"darkImage\":\"block\",\"lightImage\":\"none\",\"sun\":true,\"bg\":\"rgb(13, 13, 12)\"}"
+    },
+    {
+      "name": "theme dark portrait",
+      "ok": true,
+      "detail": "block/none"
+    },
+    {
+      "name": "theme persists reload",
+      "ok": true,
+      "detail": "{\"dark\":true,\"sun\":true,\"stored\":\"dark\"}"
+    },
+    {
+      "name": "theme back to light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette opens",
+      "ok": true,
+      "detail": "{\"hidden\":false,\"state\":\"open\",\"focus\":\"cmd-k-input\",\"selected\":\"cmd-nav-home\",\"items\":31,\"groups\":[\"Navigation\",\"Actions\",\"Projects\",\"Writing\",\"Socials\"],\"overflow\":\"hidden\"}"
+    },
+    {
+      "name": "palette content",
+      "ok": true,
+      "detail": "items=31"
+    },
+    {
+      "name": "palette focus trap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette arrows",
+      "ok": true,
+      "detail": "cmd-nav-education / cmd-nav-home"
+    },
+    {
+      "name": "palette filter",
+      "ok": true,
+      "detail": "{\"visible\":[\"cmd-project-dispensary-management-system\",\"cmd-project-cpu-schedsim\",\"cmd-blog-simulating-cpu-scheduling\",\"cmd-blog-understanding-cpu-scheduling\"],\"groups\":[\"Projects\",\"Writing\"],\"empty\":false}"
+    },
+    {
+      "name": "palette empty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette restores",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette escape",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette trigger click",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette overlay close",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette copy email",
+      "ok": true,
+      "detail": "anooragsingh0007@gmail.com"
+    },
+    {
+      "name": "palette theme",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette theme restore",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "palette nav enter",
+      "ok": true,
+      "detail": "y=8163 expected=8163"
+    },
+    {
+      "name": "palette project opens",
+      "ok": true,
+      "detail": "[[\"https://github.com/anooragsingh07/Simple-AI-Assistant\",\"_blank\"]]"
+    },
+    {
+      "name": "palette social opens",
+      "ok": true,
+      "detail": "[\"https://linkedin.com/in/anooragsingh\",\"_blank\"]"
+    },
+    {
+      "name": "palette email mailto",
+      "ok": true,
+      "detail": "[\"mailto:anooragsingh0007@gmail.com\",\"_self\"]"
+    },
+    {
+      "name": "palette resume download",
+      "ok": true,
+      "detail": "Anoorag_Singh_Resume.pdf"
+    },
+    {
+      "name": "palette blog navigation",
+      "ok": true,
+      "detail": "http://127.0.0.1:8000/blog/mind-minute.html"
+    },
+    {
+      "name": "article all posts back",
+      "ok": true,
+      "detail": "url=http://127.0.0.1:8000/ y=6656 expected=6656"
+    },
+    {
+      "name": "article simulating-cpu-scheduling",
+      "ok": true,
+      "detail": "{\"testid\":\"blog-post-page\",\"h1\":\"Simulating CPU Scheduling Algorithms with C++\",\"next\":\"why-i-love-cpp.html\",\"nextTitle\":\"Why I Love Coding in C++\",\"links\":[[\"blog-post-link-github\",\"https://github.com/anooragsingh07/CPU-SchedSim--CPU-Scheduling-Simulator-\"],[\"blog-post-link-live-demo\",\"https://anooragsingh07.github.io/CPU-SchedSim--CPU-Scheduling-"
+    },
+    {
+      "name": "article why-i-love-cpp",
+      "ok": true,
+      "detail": "{\"testid\":\"blog-post-page\",\"h1\":\"Why I Love Coding in C++\",\"next\":\"understanding-cpu-scheduling.html\",\"nextTitle\":\"Understanding CPU Scheduling: FCFS, SJF, RR and Priority\",\"links\":[],\"resources\":[\"Codecademy\",\"The Cherno\",\"GeeksforGeeks\"],\"detail\":\"WHY C++ STANDS OUT |  | Memory management, low-level operations, DSA, OOP\",\"meta\":\"MAY 28, 2024 · 5 "
+    },
+    {
+      "name": "article understanding-cpu-scheduling",
+      "ok": true,
+      "detail": "{\"testid\":\"blog-post-page\",\"h1\":\"Understanding CPU Scheduling: FCFS, SJF, RR and Priority\",\"next\":\"mind-minute.html\",\"nextTitle\":\"MindMinute — One Minute to Mindfulness\",\"links\":[],\"resources\":[\"Neso Academy\",\"GeeksforGeeks\"],\"detail\":\"METRICS MEASURED IN CPU-SCHEDSIM |  | Average turnaround time, waiting time, CPU utilization — all simulated in C+"
+    },
+    {
+      "name": "article mind-minute",
+      "ok": true,
+      "detail": "{\"testid\":\"blog-post-page\",\"h1\":\"MindMinute — One Minute to Mindfulness\",\"next\":\"learning-finance-through-code.html\",\"nextTitle\":\"Learning Finance Through Code — Student Finance Tracker\",\"links\":[[\"blog-post-link-github\",\"https://github.com/anooragsingh07/Mind-Minute\"],[\"blog-post-link-live-demo\",\"https://anooragsingh07.github.io/Mind-Minute/\"]],\"r"
+    },
+    {
+      "name": "article learning-finance-through-code",
+      "ok": true,
+      "detail": "{\"testid\":\"blog-post-page\",\"h1\":\"Learning Finance Through Code — Student Finance Tracker\",\"next\":\"simulating-cpu-scheduling.html\",\"nextTitle\":\"Simulating CPU Scheduling Algorithms with C++\",\"links\":[[\"blog-post-link-github\",\"https://github.com/anooragsingh07/Student-Finance-Tracker/\"],[\"blog-post-link-live-demo\",\"https://anooragsingh07.github.io/St"
+    },
+    {
+      "name": "article theme toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "article palette opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "article palette post nav",
+      "ok": true,
+      "detail": "http://127.0.0.1:8000/blog/why-i-love-cpp.html"
+    },
+    {
+      "name": "article back to top",
+      "ok": true,
+      "detail": "y=0"
+    },
+    {
+      "name": "mobile no overflow",
+      "ok": true,
+      "detail": "{\"overflow\":false,\"navVisible\":false,\"nameVisible\":false,\"h1\":true}"
+    },
+    {
+      "name": "mobile nav hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile palette fits",
+      "ok": true,
+      "detail": "{\"left\":20,\"right\":370,\"width\":350,\"fits\":true}"
+    },
+    {
+      "name": "mobile article no overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reveals all visible",
+      "ok": true,
+      "detail": "{\"total\":37,\"visible\":37}"
+    },
+    {
+      "name": "console errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "failed requests",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "failedRequests": []
+}

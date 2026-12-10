@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "simulating-cpu-scheduling",
+    "title": "Simulating CPU Scheduling Algorithms with C++",
+    "date": "Jun 10, 2024",
+    "excerpt": "Understanding Operating Systems became much easier after I built CPU-SchedSim, a C++-based simulator for analyzing the behavior of different CPU scheduling algorithms. These are vital for efficient process management in modern OSes.",
+    "body": "\n<p>Understanding Operating Systems became much easier after I built CPU-SchedSim, a C++-based simulator for analyzing the behavior of different CPU scheduling algorithms. These are vital for efficient process management in modern OSes.</p>\n<div><p>Algorithms implemented</p><p>FCFS, SJF, Round-Robin, Priority Scheduling</p></div>\n<div><p>This project helped me deeply understand how scheduling decisions affect CPU utilization and system responsiveness.</p></div>\n<div><p>Resources</p><div><span>GeeksforGeeks</span><span>TutorialsPoint</span><span>cplusplus.com</span></div></div>\n<div><a href=\"https://github.com/anooragsingh07/CPU-SchedSim--CPU-Scheduling-Simulator-\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a><a href=\"https://anooragsingh07.github.io/CPU-SchedSim--CPU-Scheduling-Simulator-/\" target=\"_blank\" rel=\"noopener noreferrer\">Live Demo</a></div>\n"
+  },
+  {
+    "slug": "why-i-love-cpp",
+    "title": "Why I Love Coding in C++",
+    "date": "May 28, 2024",
+    "excerpt": "C++ was the language that introduced me to real programming logic. I've used it for building simulations, solving problems, and learning core computer science concepts.",
+    "body": "\n<p>C++ was the language that introduced me to real programming logic. I've used it for building simulations, solving problems, and learning core computer science concepts.</p>\n<div><p>Why C++ stands out</p><p>Memory management, low-level operations, DSA, OOP</p></div>\n<div><p>C++ also helped me in creating realistic simulators like CPU-SchedSim by providing control over thread-level behavior and CPU logic.</p></div>\n<div><p>Resources</p><div><span>Codecademy</span><span>The Cherno</span><span>GeeksforGeeks</span></div></div>\n\n"
+  },
+  {
+    "slug": "understanding-cpu-scheduling",
+    "title": "Understanding CPU Scheduling: FCFS, SJF, RR and Priority",
+    "date": "May 15, 2024",
+    "excerpt": "CPU scheduling decides the order in which processes run, which directly affects performance. Let's simplify the 4 major scheduling algorithms: FCFS, SJF, Round-Robin, Priority Scheduling.",
+    "body": "\n<p>CPU scheduling decides the order in which processes run, which directly affects performance. Let's simplify the 4 major scheduling algorithms: FCFS, SJF, Round-Robin, Priority Scheduling.</p>\n<div><p>Metrics measured in CPU-SchedSim</p><p>Average turnaround time, waiting time, CPU utilization — all simulated in C++</p></div>\n<div><p>In my CPU-SchedSim project, I simulated all of these to compare how each algorithm trades fairness against efficiency in real workloads.</p></div>\n<div><p>Resources</p><div><span>Neso Academy</span><span>GeeksforGeeks</span></div></div>\n\n"
+  },
+  {
+    "slug": "mind-minute",
+    "title": "MindMinute — One Minute to Mindfulness",
+    "date": "Apr 30, 2024",
+    "excerpt": "As students or developers, it's easy to forget to take care of our mental health. That's why I built MindMinute, a web app focused on 1-minute mindfulness breaks, using only HTML, CSS, and JavaScript.",
+    "body": "\n<p>As students or developers, it's easy to forget to take care of our mental health. That's why I built MindMinute, a web app focused on 1-minute mindfulness breaks, using only HTML, CSS, and JavaScript.</p>\n<div><p>Features</p><p>Breathing/stretching exercises, meditation prompts, animated timers, offline support</p></div>\n<div><p>This project taught me the value of building lightweight, accessible tools with minimal dependencies.</p></div>\n<div><p>Resources</p><div><span>MDN</span><span>Mindfulness Techniques</span></div></div>\n<div><a href=\"https://github.com/anooragsingh07/Mind-Minute\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a><a href=\"https://anooragsingh07.github.io/Mind-Minute/\" target=\"_blank\" rel=\"noopener noreferrer\">Live Demo</a></div>\n"
+  },
+  {
+    "slug": "learning-finance-through-code",
+    "title": "Learning Finance Through Code — Student Finance Tracker",
+    "date": "Apr 10, 2024",
+    "excerpt": "Managing personal expenses can be tough for students. I solved this with the Student Finance Tracker, a smart, student-friendly budgeting tool built using HTML, CSS, JavaScript, and Chart.js.",
+    "body": "\n<p>Managing personal expenses can be tough for students. I solved this with the Student Finance Tracker, a smart, student-friendly budgeting tool built using HTML, CSS, JavaScript, and Chart.js.</p>\n<div><p>Features</p><p>Add/delete/filter transactions, category breakdown, responsive charts, offline support</p></div>\n<div><p>This project helped me master DOM manipulation, event handling, and working with Chart.js.</p></div>\n<div><p>Resources</p><div><span>Chart.js</span><span>MDN</span><span>NerdWallet</span></div></div>\n<div><a href=\"https://github.com/anooragsingh07/Student-Finance-Tracker/\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a><a href=\"https://anooragsingh07.github.io/Student-Finance-Tracker/\" target=\"_blank\" rel=\"noopener noreferrer\">Live Demo</a></div>\n"
+  }
+]

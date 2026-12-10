@@ -1,0 +1,13 @@
+{
+  "name": "anoorag-minimal-portfolio",
+  "version": "3.0.0",
+  "private": true,
+  "description": "A minimal personal portfolio for Anoorag Singh. Static, accessible, and ready for GitHub Pages.",
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "dev": "node tools/build.cjs && node tools/serve.cjs",
+    "preview": "node tools/serve.cjs",
+    "test": "node tests/validate.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

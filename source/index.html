@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anoorag Singh — Developer, Student & Builder</title>
+  <meta name="description" content="Anoorag Singh. Software developer, B.Tech IT student, and sprinter. Projects, notes, and the things I’m learning along the way.">
+  <meta name="theme-color" content="#08090a">
+  <meta property="og:title" content="Anoorag Singh — Developer, Student & Builder">
+  <meta property="og:description" content="Learning by building. Explore my software projects, writing, and journey.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{SITE_URL}}/">
+  <meta property="og:image" content="{{SITE_URL}}/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="{{SITE_URL}}/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/folio.css">
+  <link rel="stylesheet" href="assets/orbit.css">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('anoorag-minimal-theme')||'dark'}catch{}</script>
+  <script src="assets/folio.js" defer></script>
+  <script src="assets/orbit.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anoorag Singh","url":"{{SITE_URL}}/","jobTitle":"Aspiring Software Developer","sameAs":["https://github.com/anooragsingh07","https://linkedin.com/in/anooragsingh","https://x.com/code_anoorag"]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main class="page" id="main">
+    <section class="hero" id="home" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <h1 id="intro-title">Hi, Anoorag Here</h1>
+        <p>Learning by building. One idea at a time.</p>
+      </div>
+      <div class="astro-companion">
+        <button class="avatar astronaut-launch" data-orbit-open disabled aria-label="Play Orbit Break, a 20-second star-catching game" aria-haspopup="dialog" aria-controls="orbit-dialog" aria-describedby="astro-hint">
+          <span class="avatar-figure"><img src="astronaut_avatar_dark.webp" alt="Anoorag’s astronaut companion" width="112" height="112" fetchpriority="high"></span>
+          <span class="astro-spark" aria-hidden="true">✦</span>
+        </button>
+        <span class="astro-badge" aria-hidden="true"><span></span>play</span>
+        <span class="astro-hint" id="astro-hint">Need a little space break?</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="prose">
+        <p>Tldr; I learn by building things and figuring out how they work.</p>
+        <p>IT undergrad, backend developer, and sprinter. Currently exploring AI.</p>
+        <p>For the longer version, <a href="blog/index.html">read my notes</a> or <a href="resume/Resume.pdf" target="_blank" rel="noopener noreferrer">take a look at my résumé</a>.</p>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">experience</h2><span class="section-caption">what’s next</span></div>
+      <div class="education-row">
+        <span class="school-mark" aria-hidden="true"><svg class="icon"><use href="assets/icons.svg#briefcase"/></svg></span>
+        <div class="row-content"><div class="row-top"><h3>BNP Paribas India CoE</h3><span class="row-date">Jan 2027</span></div><p class="row-subtitle">Incoming intern · INNOVERSITÉ · Six-month internship</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">things I’ve built</h2><span class="section-caption">click to explore</span></div>
+      <div class="project-list">{{FEATURED_PROJECTS}}</div>
+      <a class="understated-link" href="projects.html">Explore all {{PROJECT_COUNT}} projects</a>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">education</h2>
+      <div class="education-row">
+        <span class="school-mark" aria-hidden="true"><svg class="icon"><use href="assets/icons.svg#graduation"/></svg></span>
+        <div class="row-content"><div class="row-top"><h3>Chandigarh Engineering College</h3><span class="row-date">2023 — 2027</span></div><p class="row-subtitle">B.Tech, Information Technology · CGC Landran</p><p class="education-meta">Mohali, India <span>·</span> CGPA 8.96</p></div>
+      </div>
+      <details class="earlier-education"><summary>Earlier chapters <svg class="icon"><use href="assets/icons.svg#chevron"/></svg></summary><div><p><strong>Gyanodaya Public School</strong><span>Class 12 · CBSE · 89.2% · 2022</span></p><p><strong>S.K.M. Public School</strong><span>Class 10 · CBSE · 82% · 2020</span></p></div></details>
+    </section>
+
+    <section class="section writing" id="notes" aria-labelledby="notes-title">
+      <div class="section-heading"><h2 id="notes-title">notes along the way</h2><a class="small-link" href="blog/index.html">All writing</a></div>
+      <div class="writing-list">{{POST_ROWS}}</div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">tools I reach for</h2>
+      <ul class="skill-chips" aria-label="Core technologies"><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Git</li><li>Jest</li></ul>
+      <p class="skill-note">Also: algorithms, OOP, REST APIs, local LLMs, and a lot of debugging.</p>
+      <p class="skill-note">300+ DSA problems solved. Cleared the NPTEL DBMS exam from IIT Kharagpur.</p>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">let’s build something good.</h2>
+      <p>Have a project or opportunity in mind? I’d love to hear about it.</p>
+      <div class="email-line"><a class="email-link" href="mailto:anooragsingh0007@gmail.com">anooragsingh0007@gmail.com</a><button class="copy-button" data-copy-email aria-label="Copy email address"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#copy"/></svg><span class="copy-label">Copy</span></button></div>
+      <p class="elsewhere">Or say hello on <a href="https://x.com/code_anoorag" target="_blank" rel="noopener noreferrer">X</a>. More on <a href="https://codolio.com/profile/Anoorag%20Singh" target="_blank" rel="noopener noreferrer">Codolio</a> and <a href="https://medium.com/@anooragsingh0007" target="_blank" rel="noopener noreferrer">Medium</a>.</p>
+    </section>
+
+    <footer class="footer"><span>© <span data-year>2026</span> Anoorag Singh</span><button class="search-trigger" data-command aria-label="Search portfolio (Control or Command K)">Find something <kbd>⌘ K</kbd></button></footer>
+  </main>
+  {{DOCK}}
+  {{COMMAND_DIALOG}}
+  <dialog class="orbit-dialog" id="orbit-dialog" aria-labelledby="orbit-title" aria-describedby="orbit-intro" data-state="idle">
+    <header class="orbit-header">
+      <div><p class="orbit-eyebrow">A tiny space break</p><h2 id="orbit-title">Orbit Break<span aria-hidden="true">✦</span></h2></div>
+      <button class="orbit-close" data-orbit-close aria-label="Close Orbit Break"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+    </header>
+    <p class="orbit-intro" id="orbit-intro">Your astronaut has a little side mission. Collect as many falling stars as you can in 20 seconds.</p>
+    <div class="orbit-stats" aria-label="Mission statistics">
+      <div><span>Stars</span><strong id="orbit-score">0</strong></div>
+      <div><span>Time left</span><strong><span id="orbit-time">20</span><small>s</small></strong></div>
+      <div><span>Personal best</span><strong id="orbit-best">0</strong></div>
+    </div>
+    <div class="orbit-stage" id="orbit-stage" tabindex="0" role="group" aria-label="Star field" aria-describedby="orbit-instructions">
+      <div id="orbit-particles" aria-hidden="true"></div>
+      <div class="orbit-player" id="orbit-player" aria-hidden="true"><img src="astronaut_avatar_dark.webp" alt="" width="56" height="56"></div>
+      <div class="orbit-overlay" id="orbit-overlay">
+        <div class="orbit-overlay-copy"><span class="orbit-mission-mark" aria-hidden="true">✦</span><h3 id="orbit-message">Ready for liftoff?</h3><p id="orbit-description">A small mission. A well-earned break.</p><button class="orbit-start" data-orbit-start>Start mission <span aria-hidden="true">↗</span></button></div>
+      </div>
+    </div>
+    <div class="orbit-controls"><p id="orbit-instructions"><span class="orbit-desktop-help">Move your pointer, or use <kbd>←</kbd> <kbd>→</kbd> / A D.</span><span class="orbit-touch-help">Drag your astronaut to catch the stars.</span></p><button class="orbit-pause" data-orbit-pause disabled>Pause</button></div>
+    <p class="orbit-footnote">Just for fun. Your best score stays on this device.</p>
+    <p class="visually-hidden" id="orbit-announcement" role="status" aria-live="polite" aria-atomic="true"></p>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+/* A quiet companion in the hero, with a small game tucked behind it. */
+.astro-companion { position: relative; top: -6px; width: 112px; height: 112px; flex-shrink: 0; }
+.astro-companion .avatar { top: 0; width: 100%; height: 100%; padding: 0; display: block; overflow: hidden; transform: none; transition: border-color .25s, box-shadow .25s; }
+.avatar-figure { display: block; width: 100%; height: 100%; }
+.astro-companion .avatar img { transform: translate(var(--pet-x, 0px), var(--pet-y, 0px)) rotate(var(--pet-turn, 0deg)) scale(1.04); transition: transform .22s ease-out, filter .3s; }
+.astro-companion .avatar:not(:disabled):hover, .astro-companion .avatar:focus-visible { border-color: #fff6; box-shadow: 0 0 26px #ffffff12; }
+.astro-companion .avatar:not(:disabled):hover .avatar-figure, .astro-companion .avatar:focus-visible .avatar-figure { animation: orbit-float 3s ease-in-out infinite; }
+.astro-companion .avatar:disabled { cursor: default; }
+.astro-spark { position: absolute; right: 15%; top: 16%; color: #dcebc1; font-size: 12px; line-height: 1; opacity: 0; transform: scale(.5) rotate(-25deg); transition: opacity .2s, transform .3s; }
+.avatar:hover .astro-spark, .avatar:focus-visible .astro-spark { opacity: 1; transform: scale(1) rotate(0); }
+.astro-badge { position: absolute; bottom: -4px; left: 50%; transform: translateX(-50%); display: none; align-items: center; gap: 5px; padding: 2px 7px; border: 1px solid var(--border); border-radius: 999px; background: var(--background); color: var(--muted); font-size: 10px; line-height: 16px; pointer-events: none; }
+.astro-companion:has(.avatar:not(:disabled)) .astro-badge { display: inline-flex; }
+.astro-badge > span { width: 4px; height: 4px; border-radius: 50%; background: #a9c780; }
+.astro-hint { position: absolute; right: 0; top: calc(100% + 13px); width: max-content; max-width: 190px; padding: 6px 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--foreground); font-size: 11px; line-height: 16px; opacity: 0; pointer-events: none; transform: translateY(-4px); transition: opacity .2s, transform .2s; z-index: 5; }
+.astro-companion:has(.avatar:not(:disabled):hover) .astro-hint, .astro-companion:focus-within .astro-hint { opacity: 1; transform: none; }
+@keyframes orbit-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+
+.orbit-dialog { width: calc(100% - 28px); max-width: 480px; max-height: calc(100svh - 28px); margin: auto; padding: 0; overflow: auto; color: #f4f4f5; background: #0c0e11; border: 1px solid #ffffff26; border-radius: 20px; box-shadow: 0 25px 100px #0009; color-scheme: dark; }
+.orbit-dialog::backdrop { background: #000a; backdrop-filter: blur(8px); }
+.orbit-dialog :focus-visible { outline-color: #dcebc1; }
+.orbit-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 24px 24px 0; }
+.orbit-eyebrow { color: #90939c; font-size: 11px; line-height: 16px; margin-bottom: 5px; }
+.orbit-header h2 { font-size: 23px; line-height: 30px; letter-spacing: -.7px; }
+.orbit-header h2 > span { color: #d4e4b5; display: inline-block; margin-left: 8px; font-size: 18px; vertical-align: 2px; }
+.orbit-close { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: #ffffff08; color: #b3b5bd; }
+.orbit-close:hover { background: #ffffff15; color: #fff; }
+.orbit-close .icon { width: 16px; height: 16px; }
+.orbit-intro { margin: 12px 24px 20px; color: #a3a6af; font-size: 13px; line-height: 21px; }
+.orbit-stats { display: grid; grid-template-columns: repeat(3,1fr); margin: 0 24px 18px; gap: 12px; }
+.orbit-stats > div { display: flex; flex-direction: column; }
+.orbit-stats > div + div { border-left: 1px solid #ffffff17; padding-left: 18px; }
+.orbit-stats > div > span { font-size: 10px; line-height: 18px; color: #92959f; }
+.orbit-stats strong { display: block; font-size: 25px; line-height: 32px; font-weight: 600; letter-spacing: -.8px; font-variant-numeric: tabular-nums; }
+.orbit-stats small { font-size: 12px; font-weight: 400; color: #92959f; margin-left: 3px; }
+.orbit-stage { position: relative; isolation: isolate; height: 280px; margin: 0 16px; border: 1px solid #ffffff17; border-radius: 12px; overflow: hidden; touch-action: none; background-color: #080a0d; background-image: radial-gradient(1px 1px at 12% 19%, #ffffff70 99%, transparent), radial-gradient(1px 1px at 32% 56%, #ffffff40 99%, transparent), radial-gradient(1px 1px at 49% 16%, #ffffff40 99%, transparent), radial-gradient(1px 1px at 72% 36%, #ffffff60 99%, transparent), radial-gradient(1px 1px at 86% 72%, #ffffff45 99%, transparent), radial-gradient(1px 1px at 20% 84%, #ffffff45 99%, transparent), radial-gradient(1px 1px at 91% 9%, #ffffff60 99%, transparent), radial-gradient(ellipse at 50% 120%, #627b3e20, transparent 65%); }
+.orbit-stage::after { content: ''; width: 140%; height: 120px; position: absolute; left: -20%; bottom: -108px; border-radius: 50%; border: 1px solid #b4d28626; box-shadow: 0 -10px 45px #b4d28608; pointer-events: none; z-index: -1; }
+.orbit-stage:focus-visible { outline: 2px solid #b1bc9b; outline-offset: -3px; }
+#orbit-particles { position: absolute; inset: 0; pointer-events: none; }
+.orbit-star { position: absolute; top: 0; left: 0; width: 22px; height: 22px; color: #dfedc4; filter: drop-shadow(0 0 5px #d4eb9360); pointer-events: none; }
+.orbit-comet { position: absolute; top: 0; left: 0; width: 26px; height: 26px; color: #ffd888; filter: drop-shadow(0 0 7px #ffc85b99); pointer-events: none; }
+.orbit-comet::before { content: ''; position: absolute; width: 27px; height: 2px; right: 15px; top: 12px; transform: rotate(-42deg); transform-origin: right; background: linear-gradient(90deg,transparent,#ffd888cc); }
+.orbit-comet svg { display: block; width: 100%; height: 100%; fill: #ffdb8c30; stroke: currentColor; stroke-width: 1.6; }
+.orbit-pop { position: absolute; z-index: 1; color: #e4f1cc; font-size: 11px; font-weight: 700; text-shadow: 0 1px 8px #000; animation: orbit-pop 780ms ease-out both; }
+.orbit-pop.is-bonus { color: #ffd888; }
+@keyframes orbit-pop { from { opacity: 1; transform: translate(-50%,0) scale(.8); } to { opacity: 0; transform: translate(-50%,-38px) scale(1.1); } }
+.orbit-star svg { display: block; width: 100%; height: 100%; fill: #d3e9aa18; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.orbit-player { position: absolute; width: 56px; height: 56px; bottom: 14px; left: 50%; transform: translateX(-50%); border-radius: 50%; overflow: hidden; border: 1px solid #ffffff35; box-shadow: 0 0 24px #d3e9aa14; pointer-events: none; }
+.orbit-player img { width: 100%; height: 100%; object-fit: cover; }
+.orbit-player.is-catching { border-color: #e4f8c0; box-shadow: 0 0 25px #d3e9aa55; }
+.orbit-overlay { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 24px 18px 46px; text-align: center; background: #080a0d70; backdrop-filter: blur(3px); }
+.orbit-overlay-copy { width: 100%; }
+.orbit-mission-mark { display: block; color: #d7e9b6; font-size: 31px; line-height: 40px; margin-bottom: 12px; }
+.orbit-overlay h3 { font-size: 19px; line-height: 26px; font-weight: 600; letter-spacing: -.4px; }
+.orbit-overlay p { font-size: 12px; line-height: 20px; color: #9da1ac; margin: 6px auto 18px; max-width: 290px; }
+.orbit-start { display: inline-flex; gap: 18px; justify-content: center; align-items: center; min-height: 40px; border-radius: 7px; background: #dfedc4; color: #1b2212; font-size: 12px; font-weight: 600; padding: 9px 16px; }
+.orbit-start:hover { background: #f0f8e2; }
+.orbit-controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 20px 0; }
+.orbit-controls p { font-size: 10px; line-height: 18px; color: #9da1ac; }
+.orbit-controls kbd { color: #c9cbd1; border-color: #ffffff29; font-size: 10px; line-height: 15px; padding: 0 3px; }
+.orbit-touch-help { display: none; }
+.orbit-pause { border: 1px solid #ffffff24; border-radius: 6px; min-width: 61px; min-height: 32px; padding: 5px 10px; font-size: 11px; color: #c5c7ce; }
+.orbit-pause:hover:not(:disabled) { background: #ffffff0b; }
+.orbit-pause:disabled { opacity: .3; cursor: default; }
+.orbit-footnote { text-align: center; margin: 16px 20px 18px; font-size: 10px; line-height: 16px; color: #777d89; }
+@media (max-width:680px) { .astro-companion { width: 88px; height: 88px; top: -3px; } }
+@media (max-width:420px) {
+  .astro-companion { width: 70px; height: 70px; }
+  .astro-badge { font-size: 9px; line-height: 13px; padding: 1px 6px; bottom: -7px; gap: 4px; }
+  .astro-hint { display: none; }
+  .astro-spark { font-size: 9px; }
+  .orbit-header { padding: 20px 20px 0; }
+  .orbit-intro { margin: 10px 20px 16px; font-size: 12px; line-height: 19px; }
+  .orbit-stats { margin: 0 20px 14px; gap: 8px; }
+  .orbit-stats > div + div { padding-left: 12px; }
+  .orbit-stage { height: 250px; margin: 0 12px; }
+  .orbit-controls { padding: 12px 16px 0; }
+  .orbit-controls p { max-width: 175px; }
+  .orbit-desktop-help { display: none; }
+  .orbit-touch-help { display: inline; }
+  .orbit-footnote { margin-bottom: 14px; font-size: 9px; }
+}
+@media (max-width:350px) { .astro-companion { width: 56px; height: 56px; } .astro-badge { bottom: -9px; } }
+@media (prefers-reduced-motion:reduce) { .astro-companion .avatar img, .astro-companion .avatar-figure { animation: none !important; transform: none !important; transition: none; } }
