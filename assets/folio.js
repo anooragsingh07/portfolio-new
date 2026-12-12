@@ -68,8 +68,78 @@
   const year = new Intl.DateTimeFormat('en', {year:'numeric', timeZone:'Asia/Kolkata'}).format(new Date());
   $$('[data-year]').forEach(element => { element.textContent = year; });
 
+  $$('[data-tour-view]').forEach(button => button.addEventListener('click', () => {
+    const tour = button.closest('.project-tour');
+    $$('[data-tour-view]', tour).forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    $$('[data-tour-panel]', tour).forEach(panel => {
+      panel.hidden = panel.dataset.tourPanel !== button.dataset.tourView;
+      if (!panel.hidden && panel.dataset.previewUrl && !panel.querySelector('iframe')) {
+        const frame = document.createElement('iframe');
+        frame.src = panel.dataset.previewUrl;
+        frame.title = `${panel.dataset.previewTitle} interactive demo`;
+        frame.loading = 'lazy';
+        frame.referrerPolicy = 'no-referrer';
+        frame.setAttribute('sandbox', 'allow-scripts allow-same-origin allow-forms allow-popups');
+        panel.append(frame);
+      }
+    });
+  }));
+
+  // Cache only public activity; a failed request keeps the last useful result visible.
+  const activityList = $('#activity-list');
+  if (activityList) {
+    const status = $('#activity-status');
+    const refresh = $('#activity-refresh');
+    const cacheKey = 'anoorag-public-activity-v1';
+    let cached;
+    try { cached = JSON.parse(localStorage.getItem(cacheKey)); } catch {}
+    function renderActivity(data, stale = false) {
+      activityList.replaceChildren();
+      data.items.forEach(item => {
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = item.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        const title = document.createElement('span'); title.textContent = item.label;
+        const repo = document.createElement('small'); repo.textContent = item.repo;
+        const time = document.createElement('time'); time.dateTime = item.date;
+        time.textContent = new Date(item.date).toLocaleDateString('en', {month:'short',day:'numeric'});
+        link.append(title, repo, time); row.append(link); activityList.append(row);
+      });
+      status.textContent = `${stale ? 'Saved activity' : 'Public activity'} · Updated ${new Date(data.fetchedAt).toLocaleString('en', {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}`;
+    }
+    const validCache = cached && Array.isArray(cached.items) && Number.isFinite(cached.fetchedAt);
+    if (validCache) renderActivity(cached, true);
+    let busy = false;
+    async function loadActivity(force = false) {
+      if (busy) return;
+      if (!force && validCache && Date.now() - cached.fetchedAt < 900000) { renderActivity(cached); refresh.hidden = false; return; }
+      busy = true; refresh.disabled = true;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 8000);
+      try {
+        const response = await fetch('https://api.github.com/users/anooragsingh07/events/public?per_page=30', {signal:controller.signal,headers:{Accept:'application/vnd.github+json'}});
+        if (!response.ok) throw new Error('Activity unavailable');
+        const events = await response.json();
+        const labels = {PushEvent:'Pushed code',CreateEvent:'Created something new',PullRequestEvent:'Worked on a pull request',IssuesEvent:'Worked on an issue',ReleaseEvent:'Published a release',ForkEvent:'Forked a repository'};
+        const items = events.filter(event => labels[event.type] && /^[\w.-]+\/[\w.-]+$/.test(event.repo?.name) && Number.isFinite(Date.parse(event.created_at))).slice(0,4).map(event => ({label:labels[event.type],repo:event.repo.name.replace('anooragsingh07/',''),date:event.created_at,url:`https://github.com/${event.repo.name}`}));
+        if (!items.length) { status.textContent = 'No recent public activity to show. Explore my repositories above.'; return; }
+        cached = {items,fetchedAt:Date.now()};
+        renderActivity(cached);
+        try { localStorage.setItem(cacheKey, JSON.stringify(cached)); } catch {}
+      } catch {
+        if (cached?.items) renderActivity(cached,true);
+        else status.textContent = 'Live activity is unavailable right now. You can still explore my GitHub profile.';
+      } finally { clearTimeout(timeout); busy = false; refresh.disabled = false; refresh.hidden = false; }
+    }
+    refresh.addEventListener('click', () => loadActivity(true));
+    loadActivity();
+  }
+
   // Anchor URLs open their corresponding native disclosure, even from another page.
   let category = 'All';
+  if ($('#project-search')) {
+    $('#project-search').value = new URLSearchParams(location.search).get('skill') || '';
+  }
   function revealLinkedProject(fragment = location.hash.slice(1)) {
     let id;
     try { id = decodeURIComponent(fragment); } catch { return; }
@@ -101,6 +171,7 @@
     if ($('#project-empty')) $('#project-empty').hidden = count !== 0;
   }
   $('#project-search')?.addEventListener('input', applyProjectFilters);
+  if ($('#project-search')) applyProjectFilters();
   $$('[data-filter]').forEach(button => button.addEventListener('click', () => {
     category = button.dataset.filter;
     $$('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));

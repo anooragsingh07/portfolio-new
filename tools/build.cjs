@@ -19,9 +19,10 @@ const projectIcons = {prms:'folder','ai-assistant':'spark','campus-care':'heart'
 
 function projectRow(project) {
   const search = `${project.title} ${project.category} ${project.stack.join(' ')} ${project.description}`;
+  const tour = `<div class="project-tour" aria-label="Explore ${esc(project.title)}"><div class="tour-controls" role="group" aria-label="Project views"><button data-tour-view="overview" aria-pressed="true">Overview</button><button data-tour-view="features" aria-pressed="false">Features</button>${project.live?'<button data-tour-view="live" aria-pressed="false">Try it here ↗</button>':''}</div><div data-tour-panel="overview"><p>${esc(project.tagline)}</p><span class="tour-caption">${esc(project.category)} · ${esc(project.stack.join(' / '))}</span></div><div data-tour-panel="features" hidden><ul>${project.features.map(feature=>`<li>${esc(feature)}</li>`).join('')}</ul></div>${project.live?`<div data-tour-panel="live" data-preview-url="${esc(project.live)}" data-preview-title="${esc(project.title)}" hidden><p class="preview-note">Interactive preview · <a href="${esc(project.live)}" ${external}>Open full demo ↗</a></p><p class="preview-note">If the demo blocks embedding, use the full demo link.</p></div>`:''}</div>`;
   return `<details class="project-row" id="${project.id}" data-category="${esc(project.category)}" data-search="${esc(search)}">
   <summary><span class="project-mark ${project.id}">${icon(projectIcons[project.id])}</span><span class="row-content"><span class="row-top"><span class="project-name">${esc(project.title)}${icon('chevron')}</span><span class="row-date">${esc(project.date)}</span></span><span class="row-subtitle">${esc(project.subtitle || project.stack.slice(0,3).join(' · '))}</span></span></summary>
-  <div class="project-details"><p>${esc(project.description)}</p><ul class="project-tags" aria-label="Technologies">${project.stack.map(tag=>`<li>${esc(tag)}</li>`).join('')}</ul><div class="project-links">${project.live?`<a class="primary-link" href="${esc(project.live)}" ${external}>${icon('grid')}Live demo</a>`:''}${project.code?`<a href="${esc(project.code)}" ${external}>${icon('github')}Source code</a>`:''}${project.resume?`<a href="resume/Resume.pdf" ${external}>${icon('file')}Read in résumé</a>`:''}</div></div>
+  <div class="project-details"><p>${esc(project.description)}</p>${tour}<ul class="project-tags" aria-label="Technologies">${project.stack.map(tag=>`<li><a href="projects.html?skill=${encodeURIComponent(tag)}" aria-label="Explore projects using ${esc(tag)}">${esc(tag)}</a></li>`).join('')}</ul><div class="project-links">${project.live?`<a class="primary-link" href="${esc(project.live)}" ${external}>${icon('grid')}Live demo</a>`:''}${project.code?`<a href="${esc(project.code)}" ${external}>${icon('github')}Source code</a>`:''}${project.resume?`<a href="resume/Resume.pdf" ${external}>${icon('file')}Read in résumé</a>`:''}</div></div>
 </details>`;
 }
 
@@ -56,6 +57,7 @@ const featuredIds = ['prms','ai-assistant','campus-care','car-dealership','cpu-s
 const replacements = {
   SITE_URL:esc(siteUrl),
   PROJECT_COUNT:projects.length,
+  SKILL_LINKS:`<ul class="skill-chips" aria-label="Explore projects by technology">${['C++','JavaScript','TypeScript','Python','React','Node.js','PostgreSQL','Git','Jest'].map(skill=>`<li><a href="projects.html?skill=${encodeURIComponent(skill==='Git'?'':skill)}">${esc(skill)}</a></li>`).join('')}</ul>`,
   FEATURED_PROJECTS:featuredIds.map(id=>projectRow(projects.find(project=>project.id===id))).join('\n'),
   POST_ROWS:posts.slice(0,3).map(post=>`<a class="writing-row" href="blog/${post.slug}.html"><span>${esc(post.title)}</span><time>${esc(post.date)}</time></a>`).join('\n'),
   DOCK:dock(),

@@ -79,9 +79,18 @@
 
     <section class="section" id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">tools I reach for</h2>
-      <ul class="skill-chips" aria-label="Core technologies"><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Git</li><li>Jest</li></ul>
+      {{SKILL_LINKS}}
+      <p class="skill-note">Pick a technology to explore the projects behind it.</p>
       <p class="skill-note">Also: algorithms, OOP, REST APIs, local LLMs, and a lot of debugging.</p>
       <p class="skill-note">300+ DSA problems solved. Cleared the NPTEL DBMS exam from IIT Kharagpur.</p>
+    </section>
+
+    <section class="section github-activity" id="activity" aria-labelledby="activity-title">
+      <div class="section-heading"><h2 id="activity-title">on my GitHub</h2><a class="small-link" href="https://github.com/anooragsingh07" target="_blank" rel="noopener noreferrer">View profile ↗</a></div>
+      <p class="activity-status" id="activity-status" role="status">Loading recent public activity…</p>
+      <ul class="activity-list" id="activity-list"></ul>
+      <button class="small-link activity-refresh" id="activity-refresh" hidden>Refresh activity</button>
+      <noscript><p class="skill-note">Explore my latest work on the GitHub profile above.</p></noscript>
     </section>
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">

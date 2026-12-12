@@ -21,7 +21,8 @@ for(const file of htmlFiles){
     const url=match[1];
     if(/^(?:https?:|mailto:|data:)/.test(url))continue;
     check(!url.startsWith('/'),`${relative}: root-relative URL breaks project Pages: ${url}`);
-    const [resource,fragment]=url.split('#');
+    const [resourceWithQuery,fragment]=url.split('#');
+    const resource=resourceWithQuery.split('?')[0];
     const target=resource?path.resolve(path.dirname(file),decodeURIComponent(resource)):file;
     check(target.startsWith(dist+path.sep),`${relative}: URL escaped artifact: ${url}`);
     check(fs.existsSync(target),`${relative}: missing local resource ${url}`);
